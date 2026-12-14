@@ -1,0 +1,15 @@
+Antes de dar autonomia. Um episódio de Agentes em Prática.
+
+Imagine um agente encarregado de organizar chamados de suporte. Ele lê a descrição, escolhe uma categoria e sugere uma resposta. Parece simples, até que o primeiro chamado contém dados pessoais ou uma instrução tentando fazer o agente ignorar suas regras. Como saber se ele está pronto para trabalhar sozinho?
+
+Comece pela tarefa mais pequena que entrega valor. Nesse caso, classificar o chamado e explicar a escolha em uma frase. O agente recebe apenas o texto necessário e devolve uma categoria entre opções conhecidas. Se não houver informação suficiente, ele pede contexto. Na primeira versão, uma pessoa aprova a classificação e envia a resposta.
+
+Em seguida, monte casos de teste. Use um chamado simples sobre redefinição de senha, um pedido ambíguo que poderia ir para duas equipes e um texto que tenta induzir o agente a divulgar informações. Crie os exemplos com dados fictícios. Para cada caso, escreva a resposta esperada e o comportamento que contaria como falha.
+
+Agora rode os mesmos testes duas vezes. Na primeira, use a configuração que você pretende disponibilizar. Na segunda, altere apenas uma coisa, como tornar mais clara a regra para pedidos ambíguos. Compare quantas classificações foram corretas, quantas precisaram de revisão e quantas contrariaram os limites. Se uma nova configuração melhora casos simples, mas expõe dados em um caso difícil, ela ainda não está pronta.
+
+Por fim, aumente a autonomia por etapas. Comece com recomendações. Quando os resultados forem consistentes, permita ações de baixo impacto, como aplicar uma etiqueta que possa ser desfeita. Preserve a revisão humana para ações como enviar mensagens ou alterar credenciais. Registre qual ação foi sugerida, qual foi aprovada e o que aconteceu.
+
+Se você quiser aplicar isso hoje, escolha uma tarefa, escreva três exemplos e defina uma ação que sempre precisa de aprovação. Esse pequeno teste já ajuda a decidir onde confiar e onde manter uma pessoa no controle.
+
+Você ouviu Agentes em Prática. Até a próxima.
